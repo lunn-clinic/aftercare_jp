@@ -228,7 +228,7 @@ export default function Home() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={`${BASE_PATH}/specialist-mark.png`}
-              alt="피부과 전문의"
+              alt="皮膚科専門医"
               className="h-[44px] w-[44px] drop-shadow-[0_2px_8px_rgba(215,29,32,0.35)]"
             />
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -246,7 +246,7 @@ export default function Home() {
               className="text-[19px] font-semibold leading-[22.3px] whitespace-nowrap mx-[5px]"
               style={{ letterSpacing: "-0.57px", ...SILVER_GRAD_SUBTITLE }}
             >
-              시술 후 주의사항
+              施術後の注意事項
             </p>
             <DashWithDiamond side="right" />
           </div>
