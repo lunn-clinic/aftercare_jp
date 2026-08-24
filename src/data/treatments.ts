@@ -35,7 +35,7 @@ export const treatments: Treatment[] = [
   },
   {
     slug: "skin-booster",
-    name: "スキンブースター",
+    name: "リトゥオ/スキンブースター",
     category: "regeneration",
     notes: [
       "施術後、内出血や腫れが一時的に現れる場合があります。",
