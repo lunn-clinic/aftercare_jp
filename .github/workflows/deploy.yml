@@ -27,6 +27,7 @@ jobs:
       - name: Build static export
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+          NEXT_PUBLIC_DRAFT_BANNER: ${{ vars.NEXT_PUBLIC_DRAFT_BANNER }}
         run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
